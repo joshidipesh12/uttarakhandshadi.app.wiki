@@ -11,7 +11,7 @@ The following is a list of API to be integrated into the APP, and their respecti
 | getProfileByID | Done ✅ | get other user profile is live with blured astro & family info + hidden first name |
 | getExpressedInterest | Done ✅ | expressed interests are visible in the respective page |
 | getSentInterest | Done ✅ | sent interests are visible in the respective page |
-| send interest | Done ✅ | send interest is available using heart button on cards (need add same button in profile page) |
+| send interest | Done ✅ | send interest is available using heart button on cards (will add it in profile page as well) |
 | getRecentVisitors | Done ✅ | recent visitors visible in respective page |
 | checkViewContact | TODO | need to discuss UI (Paid Feature) |
 | getContactVisted | Done ✅ | visited contacts are available in respective page |
