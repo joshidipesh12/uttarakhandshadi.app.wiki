@@ -14,8 +14,8 @@ The following is a list of API to be integrated into the APP, and their respecti
 | send interest | Done ✅ | send interest is available using heart button on cards (need add same button in profile page) |
 | getRecentVisitors | Done ✅ | recent visitors visible in respective page |
 | checkViewContact | TODO | need to discuss UI (Paid Feature) |
-| getContactVisted | Done ✅ | visited contacts are available in respective page (need to be tested) |
-| getIgnoreProfile | Done ✅ | ignored users are available in respective page (need to be tested) |
+| getContactVisted | Done ✅ | visited contacts are available in respective page |
+| getIgnoreProfile | Done ✅ | ignored users are available in respective page |
 | getUserMembership | Done ✅ | user membership status is visible in drawer (with remaining days) and profile page |
 | getEditProfile | In Progress | -- |
 | ignore profile | TODO | -- |
