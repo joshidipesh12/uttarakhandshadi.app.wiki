@@ -35,5 +35,5 @@ The following is a list of API to be integrated into the APP, and their respecti
 | verify-otp | TODO | -- |
 
 
-
+... will add more here.
 
