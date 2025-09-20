@@ -17,22 +17,24 @@ The following is a list of API to be integrated into the APP, and their respecti
 | getContactVisted | Done ✅ | visited contacts are available in respective page |
 | getIgnoreProfile | Done ✅ | ignored users are available in respective page |
 | getUserMembership | Done ✅ | user membership status is visible in drawer (with remaining days) and profile page |
-| getEditProfile | In Progress | -- |
-| ignore profile | TODO | -- |
+| getEditProfile | Not Required | -- |
+| ignore profile | Done ✅ | -- |
 | getMangalikProfile | TODO | -- |
-| update profile | In Progress | -- |
-| send messages | TODO | -- |
-| getUserMessages | TODO | -- |
-| getMemberships | TODO | -- |
-| getEditPreferences | In Progress | -- |
-| update preferences | In Progress | -- |
+| update profile | Done ✅ | -- |
+| send messages | Done ✅ | -- |
+| getUserMessages | Done ✅ | -- |
+| getMessages | Done ✅ | -- |
+| getMemberships | Done ✅ | -- |
+| getEditPreferences | Done ✅ | -- |
+| update preferences | Done ✅ | -- |
 | getSecondMarriage | TODO | -- |
 | getCityProfiles | TODO | -- |
-| set profile pic | TODO | -- |
-| getUploadPhoto | TODO | -- |
-| upload profile photo | TODO | -- |
-| register | TODO | -- |
-| verify-otp | TODO | -- |
+| set profile pic | Done ✅ | -- |
+| getUploadPhoto | Done ✅ | -- |
+| upload profile photo | Done ✅ | -- |
+| register | Done ✅ | -- |
+| verify-otp | Done ✅ | -- |
+| cities-mapping | Done ✅ | -- |
 
 
 ... will add more here.
